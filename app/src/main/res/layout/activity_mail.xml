@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:openDrawer="none">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/deapblue">
+
+
+
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@color/teal"
+            app:layout_constraintTop_toTopOf="parent"
+            app:title="Mi Aplicación"
+            app:titleTextColor="@color/deapblue"
+            tools:layout_editor_absoluteX="0dp"
+            />
+
+        <TextView
+            android:id="@+id/home"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/Home"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:background="@color/deapblue"
+            android:textSize="40sp"
+            android:textColor="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/toolbar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"/>
+
+
+        <TextView
+        android:id="@+id/sabias_que"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/Sabias_que"
+        android:background="@color/deepblue_1"
+        android:textSize="25sp"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/home"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"/>
+
+
+        <TextView
+            android:id="@+id/fact_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/Fact_1"
+            android:background="@color/teal"
+            android:textSize="20sp"
+            android:textColor="@color/deepblue"
+            app:layout_constraintTop_toBottomOf="@id/sabias_que"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"/>
+
+        <TextView
+            android:id="@+id/nombre_gatos_titulo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/Nombres_gato_título"
+            android:background="@color/deepblue_1"
+            android:textSize="25sp"
+            android:textColor="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/fact_1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"/>
+
+        <TextView
+            android:id="@+id/nombres_gatos"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/Nombres_gatos"
+            android:background="@color/teal"
+            android:textSize="20sp"
+            android:textColor="@color/deepblue"
+            app:layout_constraintTop_toBottomOf="@id/nombre_gatos_titulo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"/>
+
+        <TextView
+            android:id="@+id/alimentos_perros_titulo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/Alimentos_perros_titulo"
+            android:background="@color/deepblue_1"
+            android:textSize="25sp"
+            android:textColor="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/nombres_gatos"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"/>
+
+        <TextView
+            android:id="@+id/alimentos_perros"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/Alimentos_perros"
+            android:background="@color/teal"
+            android:textSize="20sp"
+            android:textColor="@color/deepblue"
+            app:layout_constraintTop_toBottomOf="@id/alimentos_perros_titulo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"/>
+
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="0dp"
+            android:layout_height="160dp"
+            android:layout_marginTop="24dp"
+            android:contentDescription="Logo Pelhijos"
+            android:scaleType="centerInside"
+            android:src="@drawable/logo_pelhijos"
+            app:layout_constraintTop_toBottomOf="@id/alimentos_perros"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:menu="@menu/main_menu" />
+
+</androidx.drawerlayout.widget.DrawerLayout>

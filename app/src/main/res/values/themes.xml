@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema principal de la app (AppCompat/Material) -->
+    <style name="Theme.Pelhijos" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/deapblue</item>
+        <item name="colorPrimaryDark">@color/deapblue</item>
+        <item name="colorAccent">@color/teal</item>
+    </style>
+
+    <!-- Tema del splash -->
+    <style name="Theme.App.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/deapblue</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_pelhijos</item>
+        <item name="postSplashScreenTheme">@style/Theme.Pelhijos</item>
+    </style>
+</resources>

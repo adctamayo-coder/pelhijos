@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Pelhijos</string>
+    <string name="item_1">Item 1</string>
+    <string name="item_2">Item 2</string>
+    <string name="item_3">Item 3</string>
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+    <string name="navigation_drawer_open">Abrir menú</string>
+    <string name="navigation_drawer_close">Cerrar menú</string>
+    <string name="Home">HOME</string>
+    <string name="Gato1">Pancho,   5años</string>
+    <string name="Gato2">Cordelia,   0.7años</string>
+    <string name="Gato3">Juan P.,   7años</string>
+    <string name="Gato4">LaNena,   0.5años</string>
+    <string name="Gato5">Minino,    1años</string>
+    <string name="Gato6">Señor Bigotes,    3años</string>
+    <string name="Gato7">Luna,    3años</string>
+    <string name="Gato8">Totopo,   4 años</string>
+    <string name="Gato9">Manola,   2años</string>
+    <string name="Gato10">Chirs,   1años</string>
+    <string name="Pelhijos">Pelhijos</string>
+    <string name="Sabias_que">¿Sabías qué?</string>
+    <string name="Fact_1">El contar con mascotas en tu hogar disminuye considerablemente los niveles de estrés y ansiedad. Las mascotas son seres sumamente empáticos y te pueden ayudar a procesar emociones. Además algunas personas dicen que absorven energías malas, y aunque esto no esté comprobado, aquí todos lo creemos.</string>
+    <string name="Nombres_gato_título">¡La mejor lista de nombres de gato!</string>
+    <string name="Nombres_gatos">PiCATso, Catorade, Tito El Gatito, Michigan, Michimiliano, Michaela, No Miaumes, Bartholomiau y Cat Bunny</string>
+    <string name="Alimentos_perros_titulo">¡Los mejores alimentos para tus perrhijos!</string>
+    <string name="Alimentos_perros">Royal Canin, Hills Science Diet, Purina Pro Plan, Eukanuba, ¡recuerda consultar a tu veterinario antes de cambiar la dieta de tu mascota!</string>
+
+
+
+</resources>

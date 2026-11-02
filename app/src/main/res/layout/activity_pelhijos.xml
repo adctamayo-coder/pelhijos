@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_pelhijos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Perfil">
+
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:background="@color/deapblue"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Mi Aplicación"
+        app:titleTextColor="@android:color/white"
+        tools:layout_editor_absoluteX="0dp" />
+
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guia_centro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.5" />
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:background="@color/deapblue"
+                app:layout_constraintTop_toTopOf="parent"
+                app:title="Mi Aplicación"
+                app:titleTextColor="@android:color/white"
+                tools:layout_editor_absoluteX="0dp" />
+
+
+
+            <TextView
+                android:layout_width="351sp"
+                android:layout_height="147sp"
+                android:id="@+id/pelhijos_titulo"
+                android:contentDescription="Pelhijos Título"
+                android:text="@string/Pelhijos"
+                android:textAlignment="viewEnd"
+                android:textColor="@color/deapblue"
+                android:textSize="30sp"
+                android:textAllCaps="true"
+                tools:layout_editor_absoluteX="32dp"
+                tools:layout_editor_absoluteY="258dp"
+                app:layout_constraintStart_toStartOf="@+id/toolbar"
+                app:layout_constraintEnd_toEndOf="@id/toolbar"
+                app:layout_constraintTop_toBottomOf="@id/toolbar"/>
+
+            <TextView
+                android:id="@+id/texto1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato1"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato1"
+                app:layout_constraintEnd_toEndOf="@id/gato1"
+                app:layout_constraintTop_toBottomOf="@id/gato1" />
+
+            <TextView
+                android:id="@+id/texto2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato2"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato2"
+                app:layout_constraintEnd_toEndOf="@id/gato2"
+                app:layout_constraintTop_toBottomOf="@id/gato2" />
+
+            <TextView
+                android:id="@+id/texto3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato3"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato3"
+                app:layout_constraintEnd_toEndOf="@id/gato3"
+                app:layout_constraintTop_toBottomOf="@id/gato3" />
+
+            <TextView
+                android:id="@+id/texto4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato4"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato4"
+                app:layout_constraintEnd_toEndOf="@id/gato4"
+                app:layout_constraintTop_toBottomOf="@id/gato4" />
+
+            <TextView
+                android:id="@+id/texto5"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato5"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato5"
+                app:layout_constraintEnd_toEndOf="@id/gato5"
+                app:layout_constraintTop_toBottomOf="@id/gato5" />
+
+            <TextView
+                android:id="@+id/texto6"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato6"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato6"
+                app:layout_constraintEnd_toEndOf="@id/gato6"
+                app:layout_constraintTop_toBottomOf="@id/gato6" />
+
+            <TextView
+                android:id="@+id/texto7"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato7"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato7"
+                app:layout_constraintEnd_toEndOf="@id/gato7"
+                app:layout_constraintTop_toBottomOf="@id/gato7" />
+
+            <TextView
+                android:id="@+id/texto8"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato8"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato8"
+                app:layout_constraintEnd_toEndOf="@id/gato8"
+                app:layout_constraintTop_toBottomOf="@id/gato8" />
+
+            <TextView
+                android:id="@+id/texto9"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato9"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato9"
+                app:layout_constraintEnd_toEndOf="@id/gato9"
+                app:layout_constraintTop_toBottomOf="@id/gato9" />
+
+            <TextView
+                android:id="@+id/texto10"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/Gato10"
+                android:textColor="@color/deapblue"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@id/gato10"
+                app:layout_constraintEnd_toEndOf="@id/gato10"
+                app:layout_constraintTop_toBottomOf="@id/gato10" />
+
+            <ImageView
+                android:id="@+id/gato1"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="6dp"
+                android:layout_marginTop="24dp"
+                android:contentDescription="Imagen gatuna 1"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato1"
+                app:layout_constraintStart_toStartOf="@+id/pelhijos_titulo"
+                app:layout_constraintEnd_toStartOf="@id/guia_centro"
+                app:layout_constraintTop_toBottomOf="@id/pelhijos_titulo"/>
+
+            <ImageView
+                android:id="@+id/gato2"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Imagen gatuna 2"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato2"
+                app:layout_constraintStart_toEndOf="@id/guia_centro"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/pelhijos_titulo"/>
+
+
+            <ImageView
+                android:id="@+id/gato3"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="6dp"
+                android:layout_marginTop="24dp"
+                android:contentDescription="Imagen gatuna 3"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato3"
+                app:layout_constraintStart_toStartOf="@+id/gato1"
+                app:layout_constraintEnd_toStartOf="@id/guia_centro"
+                app:layout_constraintTop_toBottomOf="@id/gato1"/>
+
+            <ImageView
+                android:id="@+id/gato4"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Imagen gatuna 4"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato4"
+                app:layout_constraintStart_toEndOf="@id/guia_centro"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/gato2"/>
+
+            <ImageView
+                android:id="@+id/gato5"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="6dp"
+                android:layout_marginTop="24dp"
+                android:contentDescription="Imagen gatuna 5"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato5"
+                app:layout_constraintStart_toStartOf="@+id/gato3"
+                app:layout_constraintEnd_toStartOf="@id/guia_centro"
+                app:layout_constraintTop_toBottomOf="@id/gato3"/>
+
+            <ImageView
+                android:id="@+id/gato6"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Imagen gatuna 6"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato6"
+                app:layout_constraintStart_toEndOf="@id/guia_centro"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/gato4"/>
+
+            <ImageView
+                android:id="@+id/gato7"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="6dp"
+                android:layout_marginTop="24dp"
+                android:contentDescription="Imagen gatuna 7"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato7"
+                app:layout_constraintStart_toStartOf="@+id/gato5"
+                app:layout_constraintEnd_toStartOf="@id/guia_centro"
+                app:layout_constraintTop_toBottomOf="@id/gato5"/>
+
+            <ImageView
+                android:id="@+id/gato8"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Imagen gatuna 8"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato8"
+                app:layout_constraintStart_toEndOf="@id/guia_centro"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/gato6"/>
+
+            <ImageView
+                android:id="@+id/gato9"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="6dp"
+                android:layout_marginTop="24dp"
+                android:contentDescription="Imagen gatuna 9"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato9"
+                app:layout_constraintStart_toStartOf="@+id/gato7"
+                app:layout_constraintEnd_toStartOf="@id/guia_centro"
+                app:layout_constraintTop_toBottomOf="@id/gato7"/>
+
+            <ImageView
+                android:id="@+id/gato10"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginStart="6dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="Imagen gatuna 10"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gato10"
+                app:layout_constraintStart_toEndOf="@id/guia_centro"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/gato8"/>
+
+
+
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout> <!-- línea 197 -->     <!-- línea 198: cámbiala -->
+    </androidx.core.widget.NestedScrollView>                 <!-- línea 198: cámbiala -->
+</androidx.constraintlayout.widget.ConstraintLayout>
