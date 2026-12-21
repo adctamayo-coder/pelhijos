@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perrito y gatito</title>
+<style>
+  /* ---------- Contenedor ---------- */
+  .pets-scene {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    display: block;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #03dac5;
+    overflow: hidden;
+  }
+
+  /* Todas las transformaciones usan coordenadas del viewBox */
+  .pets-scene * { transform-box: view-box; }
+
+  /* ---------- Perrito ---------- */
+  .dog-tail {
+    transform-origin: 238px 300px;
+    animation: wag 0.35s ease-in-out infinite alternate;
+  }
+  @keyframes wag {
+    from { transform: rotate(-18deg); }
+    to   { transform: rotate(22deg); }
+  }
+
+  .dog-head {
+    transform-origin: 190px 250px;
+    animation: dog-tilt 4s ease-in-out infinite;
+  }
+  @keyframes dog-tilt {
+    0%, 100% { transform: rotate(0deg); }
+    30%      { transform: rotate(-7deg); }
+    60%      { transform: rotate(5deg); }
+  }
+
+  .dog-ear-l {
+    transform-origin: 150px 175px;
+    animation: ear-flop-l 1.6s ease-in-out infinite;
+  }
+  .dog-ear-r {
+    transform-origin: 230px 175px;
+    animation: ear-flop-r 1.6s ease-in-out infinite;
+  }
+  @keyframes ear-flop-l { 0%,100% { transform: rotate(0); }  50% { transform: rotate(-8deg); } }
+  @keyframes ear-flop-r { 0%,100% { transform: rotate(0); }  50% { transform: rotate(8deg); } }
+
+  .dog-tongue {
+    transform-origin: 190px 232px;
+    animation: pant 0.6s ease-in-out infinite alternate;
+  }
+  @keyframes pant {
+    from { transform: scaleY(0.85); }
+    to   { transform: scaleY(1.15); }
+  }
+
+  .dog-body {
+    transform-origin: 190px 340px;
+    animation: breathe 2.4s ease-in-out infinite;
+  }
+
+  /* ---------- Gatito ---------- */
+  .cat-tail {
+    transform-origin: 452px 312px;
+    animation: sway 2.8s ease-in-out infinite;
+  }
+  @keyframes sway {
+    0%, 100% { transform: rotate(-10deg); }
+    50%      { transform: rotate(14deg); }
+  }
+
+  .cat-head {
+    transform-origin: 410px 250px;
+    animation: cat-tilt 5s ease-in-out infinite 0.8s;
+  }
+  @keyframes cat-tilt {
+    0%, 100% { transform: rotate(0deg); }
+    40%      { transform: rotate(6deg); }
+    70%      { transform: rotate(-4deg); }
+  }
+
+  .cat-ear-r {
+    transform-origin: 435px 165px;
+    animation: twitch 4.5s ease-in-out infinite;
+  }
+  @keyframes twitch {
+    0%, 86%, 100% { transform: rotate(0); }
+    89%           { transform: rotate(12deg); }
+    92%           { transform: rotate(-4deg); }
+    95%           { transform: rotate(8deg); }
+  }
+
+  .cat-body {
+    transform-origin: 410px 340px;
+    animation: breathe 3.2s ease-in-out infinite 0.5s;
+  }
+
+  @keyframes breathe {
+    0%, 100% { transform: scale(1, 1); }
+    50%      { transform: scale(1.015, 1.03); }
+  }
+
+  /* ---------- Parpadeo (ambos) ---------- */
+  .eye {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: blink 4.2s infinite;
+  }
+  .cat-eye { animation-delay: 1.3s; }
+  @keyframes blink {
+    0%, 94%, 100% { transform: scaleY(1); }
+    97%           { transform: scaleY(0.08); }
+  }
+
+  /* ---------- Corazones ---------- */
+  .heart {
+    opacity: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: float-up 3.6s ease-out infinite;
+  }
+  .heart:nth-of-type(2) { animation-delay: 1.2s; }
+  .heart:nth-of-type(3) { animation-delay: 2.4s; }
+  @keyframes float-up {
+    0%   { opacity: 0;   transform: translate(0, 0) scale(0.5); }
+    15%  { opacity: 1; }
+    100% { opacity: 0;   transform: translate(var(--dx, 0), -110px) scale(1.1); }
+  }
+  .heart.h1 { --dx: -8px; }
+  .heart.h2 { --dx: 10px; }
+  .heart.h3 { --dx: 0px; }
+
+  /* ---------- Accesibilidad ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    .pets-scene * { animation: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<svg class="pets-scene" viewBox="0 0 600 400" role="img"
+     aria-label="Un perrito y un gatito sentados juntos, moviendo la cola">
+
+  <!-- Suelo y sombras -->
+  <ellipse cx="300" cy="372" rx="260" ry="14" fill="#000" opacity="0.06"/>
+  <ellipse cx="190" cy="360" rx="80" ry="10" fill="#000" opacity="0.10"/>
+  <ellipse cx="410" cy="360" rx="75" ry="10" fill="#000" opacity="0.10"/>
+
+  <!-- ======== PERRITO ======== -->
+  <g id="dog">
+    <!-- cola -->
+    <g class="dog-tail">
+      <path d="M238 300 Q272 270 268 236" fill="none" stroke="#c98b4f"
+            stroke-width="18" stroke-linecap="round"/>
+    </g>
+
+    <g class="dog-body">
+      <!-- cuerpo -->
+      <ellipse cx="190" cy="298" rx="56" ry="62" fill="#d9a066"/>
+      <ellipse cx="190" cy="312" rx="32" ry="42" fill="#f3d9b1"/>
+      <!-- patas -->
+      <rect x="150" y="326" width="26" height="36" rx="13" fill="#d9a066"/>
+      <rect x="204" y="326" width="26" height="36" rx="13" fill="#d9a066"/>
+      <ellipse cx="163" cy="360" rx="16" ry="8" fill="#f3d9b1"/>
+      <ellipse cx="217" cy="360" rx="16" ry="8" fill="#f3d9b1"/>
+    </g>
+
+    <!-- cabeza -->
+    <g class="dog-head">
+      <g class="dog-ear-l">
+        <ellipse cx="146" cy="205" rx="20" ry="42" fill="#a86a35" transform="rotate(12 146 205)"/>
+      </g>
+      <g class="dog-ear-r">
+        <ellipse cx="234" cy="205" rx="20" ry="42" fill="#a86a35" transform="rotate(-12 234 205)"/>
+      </g>
+      <circle cx="190" cy="200" r="54" fill="#d9a066"/>
+      <!-- mancha en el ojo -->
+      <ellipse cx="210" cy="190" rx="20" ry="18" fill="#a86a35" opacity="0.55"/>
+      <!-- hocico -->
+      <ellipse cx="190" cy="222" rx="28" ry="21" fill="#f3d9b1"/>
+      <!-- ojos -->
+      <ellipse class="eye" cx="170" cy="190" rx="6" ry="7" fill="#2a1d15"/>
+      <ellipse class="eye" cx="210" cy="190" rx="6" ry="7" fill="#2a1d15"/>
+      <circle cx="172" cy="187" r="2" fill="#fff"/>
+      <circle cx="212" cy="187" r="2" fill="#fff"/>
+      <!-- nariz y boca -->
+      <ellipse cx="190" cy="212" rx="10" ry="7" fill="#2f2018"/>
+      <path d="M190 219 v8 M190 227 q-8 8 -15 1 M190 227 q8 8 15 1"
+            fill="none" stroke="#2f2018" stroke-width="2.5" stroke-linecap="round"/>
+      <ellipse class="dog-tongue" cx="190" cy="236" rx="7" ry="9" fill="#ef7f8e"/>
+    </g>
+  </g>
+
+  <!-- ======== GATITO ======== -->
+  <g id="cat">
+    <!-- cola -->
+    <g class="cat-tail">
+      <path d="M452 312 Q510 300 498 240 Q492 215 510 205" fill="none"
+            stroke="#7c8598" stroke-width="16" stroke-linecap="round"/>
+    </g>
+
+    <g class="cat-body">
+      <ellipse cx="410" cy="298" rx="52" ry="60" fill="#8d96a8"/>
+      <ellipse cx="410" cy="312" rx="28" ry="40" fill="#d9deea"/>
+      <rect x="372" y="326" width="24" height="36" rx="12" fill="#8d96a8"/>
+      <rect x="424" y="326" width="24" height="36" rx="12" fill="#8d96a8"/>
+      <ellipse cx="384" cy="360" rx="15" ry="7" fill="#d9deea"/>
+      <ellipse cx="436" cy="360" rx="15" ry="7" fill="#d9deea"/>
+    </g>
+
+    <g class="cat-head">
+      <!-- orejas -->
+      <polygon points="368,185 372,132 408,163" fill="#8d96a8"/>
+      <polygon points="376,170 378,146 396,162" fill="#f2a9b8"/>
+      <g class="cat-ear-r">
+        <polygon points="452,185 448,132 412,163" fill="#8d96a8"/>
+        <polygon points="444,170 442,146 424,162" fill="#f2a9b8"/>
+      </g>
+      <!-- cara -->
+      <circle cx="410" cy="206" r="48" fill="#8d96a8"/>
+      <!-- rayitas -->
+      <path d="M410 160 v14 M398 162 l3 12 M422 162 l-3 12" stroke="#6f788b"
+            stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="410" cy="225" rx="22" ry="16" fill="#d9deea"/>
+      <!-- ojos -->
+      <g class="eye cat-eye">
+        <ellipse cx="391" cy="203" rx="9" ry="10" fill="#9ad86b"/>
+        <ellipse cx="391" cy="203" rx="3" ry="8" fill="#1e2a1a"/>
+      </g>
+      <g class="eye cat-eye">
+        <ellipse cx="429" cy="203" rx="9" ry="10" fill="#9ad86b"/>
+        <ellipse cx="429" cy="203" rx="3" ry="8" fill="#1e2a1a"/>
+      </g>
+      <circle cx="394" cy="199" r="2" fill="#fff"/>
+      <circle cx="432" cy="199" r="2" fill="#fff"/>
+      <!-- nariz y boca -->
+      <polygon points="404,218 416,218 410,226" fill="#ef8fa3"/>
+      <path d="M410 226 v4 M410 230 q-6 6 -12 1 M410 230 q6 6 12 1"
+            fill="none" stroke="#4a4f5e" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- bigotes -->
+      <g stroke="#eef1f7" stroke-width="1.8" stroke-linecap="round">
+        <path d="M384 224 L350 218"/><path d="M384 230 L350 234"/>
+        <path d="M436 224 L470 218"/><path d="M436 230 L470 234"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ======== CORAZONES ======== -->
+  <g id="hearts" fill="#f0627f">
+    <path class="heart h1" transform="translate(292 150)"
+          d="M0 6 C-10 -6 -22 4 -10 14 L0 24 L10 14 C22 4 10 -6 0 6 Z"/>
+    <path class="heart h2" transform="translate(305 160)"
+          d="M0 6 C-10 -6 -22 4 -10 14 L0 24 L10 14 C22 4 10 -6 0 6 Z"/>
+    <path class="heart h3" transform="translate(298 155)"
+          d="M0 6 C-10 -6 -22 4 -10 14 L0 24 L10 14 C22 4 10 -6 0 6 Z"/>
+  </g>
+</svg>
+
+</body>
+</html>

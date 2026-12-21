@@ -7,6 +7,11 @@
     android:layout_height="match_parent"
     tools:context=".Perfil">
 
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/compose_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
 
     <com.google.android.material.appbar.MaterialToolbar
         android:id="@+id/toolbar"
@@ -38,7 +43,7 @@
                 app:layout_constraintGuide_percent="0.5" />
 
             <com.google.android.material.appbar.MaterialToolbar
-                android:id="@+id/toolbar"
+                android:id="@+id/toolbar_pelhijos"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
@@ -49,22 +54,34 @@
                 tools:layout_editor_absoluteX="0dp" />
 
 
-
             <TextView
+                android:id="@+id/pelhijos_titulo"
                 android:layout_width="351sp"
                 android:layout_height="147sp"
-                android:id="@+id/pelhijos_titulo"
                 android:contentDescription="Pelhijos Título"
                 android:text="@string/Pelhijos"
                 android:textAlignment="viewEnd"
+                android:textAllCaps="true"
                 android:textColor="@color/deapblue"
                 android:textSize="30sp"
-                android:textAllCaps="true"
-                tools:layout_editor_absoluteX="32dp"
-                tools:layout_editor_absoluteY="258dp"
-                app:layout_constraintStart_toStartOf="@+id/toolbar"
-                app:layout_constraintEnd_toEndOf="@id/toolbar"
-                app:layout_constraintTop_toBottomOf="@id/toolbar"/>
+                app:layout_constraintEnd_toEndOf="@id/toolbar_pelhijos"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="@+id/toolbar_pelhijos"
+                app:layout_constraintTop_toBottomOf="@id/toolbar_pelhijos" />
+
+            <Button
+                android:id="@+id/btn_texto_largo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="6dp"
+                android:layout_marginEnd="6dp"
+                android:text="Notificación con texto largo"
+                android:textColor="@color/deepblue"
+                app:backgroundTint="@color/teal"
+                app:layout_constraintTop_toBottomOf="@id/pelhijos_titulo"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
 
             <TextView
                 android:id="@+id/texto1"
@@ -337,8 +354,17 @@
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/gato8"/>
 
-
-
+            <WebView
+                android:id="@+id/webview_mascotas"
+                android:layout_width="0dp"
+                android:layout_height="220dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="24dp"
+                tools:ignore="WebViewLayout"
+                app:layout_constraintTop_toBottomOf="@id/gato10"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
 
 
 
